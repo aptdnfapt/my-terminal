@@ -1,0 +1,61 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+format = """
+[░▒▓](#FF7F50)\
+[  ](bg:#FF7F50 fg:#FFFFFF)\
+[](bg:#FF7F50 fg:#FF7F50)\
+$directory\
+[](fg:#FF7F50 bg:#333333)\
+$git_branch\
+$git_status\
+[](fg:#333333 bg:#666666)\
+$package\
+$rust\
+$golang\
+$php\
+[ ](fg:#666666)\
+\n$character"""
+
+[directory]
+style = "fg:#FFFFFF bg:#FF7F50"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = " "
+"Pictures" = " "
+
+[git_branch]
+symbol = ""
+style = "bg:#333333"
+format = '[[ $symbol $branch ](fg:#FF7F50 bg:#333333)]($style)'
+
+[git_status]
+style = "bg:#333333"
+format = '[[($all_status$ahead_behind )](fg:#FF7F50 bg:#333333)]($style)'
+
+[package]
+symbol = "📦"
+style = "bg:#666666"
+format = '[[ $symbol ($version) ](fg:#FF7F50 bg:#666666)]($style)'
+
+[rust]
+symbol = ""
+style = "bg:#666666"
+format = '[[ $symbol ($version) ](fg:#FF7F50 bg:#666666)]($style)'
+
+[golang]
+symbol = ""
+style = "bg:#666666"
+format = '[[ $symbol ($version) ](fg:#FF7F50 bg:#666666)]($style)'
+
+[php]
+symbol = ""
+style = "bg:#666666"
+format = '[[ $symbol ($version) ](fg:#FF7F50 bg:#666666)]($style)'
+
+
+
